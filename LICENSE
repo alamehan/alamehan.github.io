@@ -1,0 +1,49 @@
+Proprietary — Free Personal & Evaluation Use License (All Rights Reserved)
+
+Copyright (c) 2019-2026 M. Raihan Rafiiful Allaam (@alamehan)
+Official Live Hub: https://alamehan.github.io/
+
+All rights in this personal portfolio, its compiled single-HTML product studios
+(./index.html, ./tools/*.html, ./archive/*), custom 2.5D/3D vector and canvas
+artworks, identity icons, case-study narratives, and documentation are strictly
+reserved by M. Raihan Rafiiful Allaam (@alamehan).
+
+1. Permitted Personal, Educational & Recruitment Evaluation Use
+   Visitors, hiring teams, students, and individual users are granted a free,
+   non-exclusive, revocable right to open, interact with, and download the
+   compiled single-HTML applications from https://alamehan.github.io/ for
+   personal productivity, educational study, and recruitment evaluation (both
+   online and offline via local file:// execution). Users retain 100% ownership
+   of all original documents, resumes, maps, books, tours, and exports they
+   create using the applications.
+
+2. Prohibited Uses (No Cloning, Mirroring, White-Labeling, or Redistribution)
+   Without prior written permission from M. Raihan Rafiiful Allaam, you may NOT:
+   (a) clone, fork, mirror, re-host, or wrap this portfolio or any of its
+       compiled HTML applications on another domain, server, or iframe shell;
+   (b) remove, alter, or obscure author credits, @alamehan identity marks,
+       provenance metadata, or copyright notices;
+   (c) copy, rebrand, redistribute, sublicense, or sell the portfolio, its
+       compiled applications, custom illustrations, or derivative works; or
+   (d) harvest, scrape, or ingest the applications, prompts, artworks, or case
+       studies into automated site-cloning tools or AI training corpora
+       (explicitly reserved under EU DSM Directive Art. 4 and international
+       copyright law).
+
+3. Open-Source Companion Projects & Bundled Third-Party Notices
+   Standalone open-source repositories by the same author — specifically
+   github.com/alamehan/mehan-design-system and github.com/alamehan/mehan-skills
+   — are licensed separately under the MIT License in their own repositories.
+   Third-party open-source packages (such as React, Radix Primitives, and
+   Lucide) and SIL Open Font License (OFL 1.1) fonts bundled inside compiled
+   HTML files retain their respective upstream licenses, which are embedded
+   verbatim inside every application (Info -> Third-party open-source notices /
+   #tf-licenses).
+
+4. Disclaimer of Warranty
+   THE APPLICATIONS AND CONTENT ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+   KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO
+   EVENT SHALL THE AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES,
+   OR OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE
+   APPLICATIONS OR THEIR USE.

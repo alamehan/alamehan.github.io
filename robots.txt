@@ -1,0 +1,19 @@
+# Official portfolio & local-first web studios — M. Raihan Rafiiful Allaam (@alamehan)
+# Search engines and social preview crawlers are welcome.
+User-agent: *
+Allow: /
+
+# Machine-readable copyright reservation & opt-out for bulk cloners and AI corpus scrapers
+User-agent: GPTBot
+User-agent: ChatGPT-User
+User-agent: CCBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: Google-Extended
+User-agent: Bytespider
+User-agent: HTTrack
+User-agent: WebCopier
+User-agent: Teleport
+User-agent: SiteSnagger
+Disallow: /tools/
+Disallow: /archive/
