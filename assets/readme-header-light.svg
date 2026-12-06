@@ -189,7 +189,7 @@
       <rect x="0" y="2" width="206" height="28" rx="9" fill="#cbd5e1"/>
       <rect x="0" y="0" width="206" height="28" rx="9" fill="#ffffff" stroke="#dbe3ee" stroke-width="1"/>
       <circle cx="14" cy="14" r="3.2" fill="#2563eb"/>
-      <text x="24" y="18" class="body" fill="#0f172a" font-size="12" font-weight="600">11 Offline Web Studios</text>
+      <text x="24" y="18" class="body" fill="#0f172a" font-size="12" font-weight="600">12 Offline Web Studios</text>
     </g>
 
     <g transform="translate(434, 0)">

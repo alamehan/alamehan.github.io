@@ -9,7 +9,7 @@
     (function(){
       var raw = String(location.pathname || '/').replace(/\/index\.html$/i, '').replace(/\/+$/, '') || '/';
       var lower = raw.toLowerCase();
-      var ready = ["bizpackage","careeros","contentos","critiquespike","diagranimate","epubtranslate","omnigraph","promptcraft","superdocs","superstudio","supertour"];
+      var ready = ["bizpackage","careeros","contentos","critiquespike","diagranimate","epubtranslate","omnigraph","promptcraft","snapstage","superdocs","superstudio","supertour"];
       var docsMatch = /^\/docs(?:\/([a-z0-9-]+))?(?:\/.*)?$/i.exec(lower);
       if (docsMatch) {
         var slug = docsMatch[1] ? docsMatch[1].toLowerCase() : '';

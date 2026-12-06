@@ -24,7 +24,7 @@
 
 Kebanyakan portofolio hanya *menceritakan* proses desain dan rekayasa lewat tangkapan layar statis serta daftar poin singkat — sehingga perekrut, founder, maupun rekan kolaborator hanya bisa menebak bagaimana rasanya saat produk tersebut benar-benar diklik, dibuka lewat layar ponsel, diganti ke mode gelap, atau dipakai menyelesaikan pekerjaan nyata.
 
-**Portfolio V5** mengajak pengunjung merasakan langsung kualitas itu di **[alamehan.github.io](https://alamehan.github.io/)** — dirancang dan dibangun oleh **[M. Raihan Rafiiful Allaam (@alamehan)](https://alamehan.github.io/)**. Selain enam bab narasi portofolio, bedah studi kasus mendalam, laci resume eksekutif tiga nada (*All-HR*, *Balanced*, *Specialist*), serta mesin waktu V1 hingga V5 + Early Labs (2021–2022), situs ini memuat **11 studio produk siap pakai tanpa instalasi** — masing-masing dikemas dalam satu file HTML mandiri yang berjalan di browser modern tanpa akun, tanpa server, dan tanpa pelacakan eksternal.
+**Portfolio V5** mengajak pengunjung merasakan langsung kualitas itu di **[alamehan.github.io](https://alamehan.github.io/)** — dirancang dan dibangun oleh **[M. Raihan Rafiiful Allaam (@alamehan)](https://alamehan.github.io/)**. Selain enam bab narasi portofolio, bedah studi kasus mendalam, laci resume eksekutif tiga nada (*All-HR*, *Balanced*, *Specialist*), serta mesin waktu V1 hingga V5 + Early Labs (2021–2022), situs ini memuat **12 studio produk siap pakai tanpa instalasi** — masing-masing dikemas dalam satu file HTML mandiri yang berjalan di browser modern tanpa akun, tanpa server, dan tanpa pelacakan eksternal.
 
 ---
 
@@ -41,7 +41,7 @@ Kebanyakan portofolio hanya *menceritakan* proses desain dan rekayasa lewat tang
 
 ## Keunggulan Utama
 
-- **Portofolio yang Benar-Benar Bisa Dipakai Kerja:** Jelajahi **11** aplikasi utuh lewat empat tampilan katalog yang tersinkronisasi otomatis (*Cards*, *Table*, *Deck*, dan *Orbit*) — mulai dari pemetaan pengetahuan, olah konten editorial, peracik CV & karier, rekayasa prompt terstruktur, uji ketahanan argumen, tur produk interaktif, penerjemah buku EPUB bertata letak utuh, dek presentasi, storyboard visual, strategi produk, hingga animator diagram.
+- **Portofolio yang Benar-Benar Bisa Dipakai Kerja:** Jelajahi **12** aplikasi utuh lewat empat tampilan katalog yang tersinkronisasi otomatis (*Cards*, *Table*, *Deck*, dan *Orbit*) — mulai dari pemetaan pengetahuan, olah konten editorial, peracik CV & karier, rekayasa prompt terstruktur, uji ketahanan argumen, tur produk interaktif, penerjemah buku EPUB bertata letak utuh, dek presentasi, storyboard visual, strategi produk, hingga animator diagram.
 - **Menyesuaikan Gaya Pembaca (All-HR · Balanced · Specialist):** Baik pembaca yang hanya punya waktu dua menit melihat dampak bisnis maupun rekan teknis yang ingin menyelami detail arsitektur, laci resume eksekutif dan antarmuka dua bahasa (Indonesia dan Inggris) menyesuaikan dalam satu klik.
 - **Satu File Mandiri, Siap Offline & Terjaga Privasinya:** Setiap aplikasi di **[./tools/](./tools)** mengemas sendiri permukaan taktil *Porcelain SaaS*, font open-source bawaan (Bricolage Grotesque, Figtree, dan Geist Mono), dan penyimpanan murni di perangkat — seluruh pekerjaan tetap aman di browser pengguna.
 - **Sentuhan Hangat & Mesin Waktu V1–V5:** Menyimpan arsip edisi **Portfolio V1 hingga V4** serta kapsul **Early Labs (2021–2022)** di **[./archive/](./archive)** bersama **[Profil Pribadi & Studio Skill Persona](./archive/profile/index.html)** serta dua kucing piksel *Ema & Ogo*.
@@ -51,7 +51,7 @@ Kebanyakan portofolio hanya *menceritakan* proses desain dan rekayasa lewat tang
 ## Detail Teknis & Panduan Developer
 
 <details>
-<summary><strong>🛠️ Cara Pakai Cepat &amp; Seluruh 11 Studio Single-HTML Siap Pakai</strong></summary>
+<summary><strong>🛠️ Cara Pakai Cepat &amp; Seluruh 12 Studio Single-HTML Siap Pakai</strong></summary>
 
 Setiap studio di bawah dapat dijalankan langsung lewat web maupun 100% offline dengan mengunduh satu file `.html`-nya dari [`./tools/`](./tools) lalu klik dua kali di Chrome, Edge, atau Safari:
 
@@ -65,6 +65,7 @@ Setiap studio di bawah dapat dijalankan langsung lewat web maupun 100% offline d
 | **EpubTranslate** | Terjemahkan buku EPUB utuh ke bahasamu tanpa merusak tata letak, font, dan halaman. | [Buka EpubTranslate](https://alamehan.github.io/tools/epubtranslate.html) |
 | **OmniGraph** | Petakan gambaran utuh bidang ilmu apa pun dalam satu pohon navigasi tanpa titik buta. | [Buka OmniGraph](https://alamehan.github.io/tools/omnigraph.html) |
 | **PromptCraft** | Tempa ide mentah menjadi prompt terstruktur dan skill siap pakai dalam hitungan detik. | [Buka PromptCraft](https://alamehan.github.io/tools/promptcraft.html) |
+| **SnapStage** | Rangkai screenshot jadi visual produk bersih, perbandingan, dan karusel siap tayang. | [Buka SnapStage](https://alamehan.github.io/tools/snapstage.html) |
 | **SuperDocs** | Sulap catatan proyek berantakan jadi dokumen interaktif dan slide sesuai pembacanya. | [Buka SuperDocs](https://alamehan.github.io/tools/superdocs.html) |
 | **SuperStudio** | Kunci satu gaya visual yang konsisten untuk storyboard, paket ilustrasi, dan set ikon. | [Buka SuperStudio](https://alamehan.github.io/tools/superstudio.html) |
 | **SuperTour** | Buat tur produk interaktif langkah demi langkah dan video panduan untuk aplikasi web. | [Buka SuperTour](https://alamehan.github.io/tools/supertour.html) |
@@ -76,20 +77,20 @@ Setiap studio di bawah dapat dijalankan langsung lewat web maupun 100% offline d
 
 ```mermaid
 flowchart LR
-  idx["index.html<br/>Portfolio V5 · Ringkasan Produk · CV 3-Nada"] --> tools["tools/*.html<br/>11 Studio Produk Mandiri"]
+  idx["index.html<br/>Portfolio V5 · Ringkasan Produk · CV 3-Nada"] --> tools["tools/*.html<br/>12 Studio Produk Mandiri"]
   idx --> arch["archive/v1..v4 + early-labs + profile/<br/>Arsip Edisi Historis & Kapsul Kejutan"]
 ```
 
 ```text
 alamehan.github.io/
 ├── index.html          Portfolio V5 terpadu (ID/EN, Terang/Gelap, katalog 4-mode, modal Sekilas & CV 3-nada)
-├── tools/              11 aplikasi single-file HTML mandiri (memuat Ringkasan visual di tiap tool)
+├── tools/              12 aplikasi single-file HTML mandiri (memuat Ringkasan visual di tiap tool)
 ├── archive/            Museum interaktif offline Portfolio V1–V4, Early Labs (2021–2022) & Profil Pribadi
 ├── assets/             Mockup visual portofolio (.webp), og-cover.png & banner header SVG 2.5D adaptif
 ├── 404.html & .nojekyll Routing statis GitHub Pages (termasuk redirect URL lama) & dukungan underscore
 ├── robots.txt          Izin penuh mesin pencari/sosial & opt-out hukum bot scraper massal / AI
 ├── LICENSE             Lisensi Hak Cipta Penuh — Gratis Dipakai Pribadi & Evaluasi (All Rights Reserved)
-└── REPORT.md           Laporan otomatis hasil kompilasi, ukuran file & verifikasi offline (2026-12-05)
+└── REPORT.md           Laporan otomatis hasil kompilasi, ukuran file & verifikasi offline (2026-12-06)
 ```
 
 </details>
