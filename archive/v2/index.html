@@ -84,8 +84,8 @@ Error generating stack: `+i.message+`
   var a=document.getElementById('alamehan-tc-v5');
   if(!a)return;
   var p=String(location.pathname||'').replace(/\\/g,'/');
-  if(location.protocol==='file:' && p.indexOf('/portfolio-v5/archive/') !== -1){
-    a.setAttribute('href','../../WORKSHOP.html');
+  if(location.protocol==='file:' && false){
+    a.setAttribute('href','../../index.html');
   }
 })();
 </script>
@@ -102,8 +102,8 @@ Error generating stack: `+i.message+`
 <script id="alamehan-link-guard">
 (function(){
   var p=String(location.pathname||'').replace(/\\/g,'/');
-  var isLocalRepo = location.protocol==='file:' && p.indexOf('/portfolio-v5/archive/') !== -1;
-  var v5Href = isLocalRepo ? '../../WORKSHOP.html' : '../../index.html';
+  var isLocalRepo = location.protocol==='file:' && false;
+  var v5Href = isLocalRepo ? '../../index.html' : '../../index.html';
 
   var blocked = ["/alamehan-v1/sheet","/alamehan-v1/epub","/alamehan-v1/road","/projects/nice-list-web","/projects/atoz-mind","/projects/deep-dive",".pdf"];
   var toastEl = document.getElementById('alamehan-tc-toast');

@@ -8,7 +8,7 @@ $('.alert-personalweb').click(function () {
       cancelButton: 'cancel-button-noproject',
     },
     backdrop: `rgba(13, 13, 13, 0.92)`,
-    confirmButtonText: '<a href="' + ((location.protocol === 'file:' && String(location.pathname || '').replace(/\\/g, '/').indexOf('/portfolio-v5/archive/') !== -1) ? '../../../WORKSHOP.html' : '../../../index.html') + '">Visit</a>',
+    confirmButtonText: '<a href="' + ((location.protocol === 'file:' && false) ? '../../../index.html' : '../../../index.html') + '">Visit</a>',
     showCancelButton: true,
     cancelButtonText: 'Cancel',
   });

@@ -3397,8 +3397,8 @@ if(TELEM){
 <script id="alamehan-link-guard">
 (function(){
   var p=String(location.pathname||'').replace(/\\/g,'/');
-  var isLocalRepo = location.protocol==='file:' && p.indexOf('/portfolio-v5/archive/') !== -1;
-  var v5Href = isLocalRepo ? '../../../WORKSHOP.html' : '../../../index.html';
+  var isLocalRepo = location.protocol==='file:' && false;
+  var v5Href = isLocalRepo ? '../../../index.html' : '../../../index.html';
 
   var blocked = ["bizvault.html","bizventure.html","choiceforge.html","codearmor.html","contentos.html","critiquespike.html","cvforge.html","diagranimate.html","llmforge.html","motionplain.html","omnigraph.html","promptcraft.html","protopilot.html","specpilot.html","superdocs.html","superstudio.html","supertour.html","svganimator.html","svgmatrix.html","uxmakeover.html","gauntlet=1"];
   var toastEl = document.getElementById('alamehan-tc-toast');

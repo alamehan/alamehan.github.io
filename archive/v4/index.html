@@ -9816,8 +9816,8 @@ link: Kaggle = https://www.kaggle.com/raihanallaam
   var a=document.getElementById('alamehan-tc-v5');
   if(!a)return;
   var p=String(location.pathname||'').replace(/\\/g,'/');
-  if(location.protocol==='file:' && p.indexOf('/portfolio-v5/archive/') !== -1){
-    a.setAttribute('href','../../WORKSHOP.html');
+  if(location.protocol==='file:' && false){
+    a.setAttribute('href','../../index.html');
   }
 })();
 </script>
@@ -9834,8 +9834,8 @@ link: Kaggle = https://www.kaggle.com/raihanallaam
 <script id="alamehan-link-guard">
 (function(){
   var p=String(location.pathname||'').replace(/\\/g,'/');
-  var isLocalRepo = location.protocol==='file:' && p.indexOf('/portfolio-v5/archive/') !== -1;
-  var v5Href = isLocalRepo ? '../../WORKSHOP.html' : '../../index.html';
+  var isLocalRepo = location.protocol==='file:' && false;
+  var v5Href = isLocalRepo ? '../../index.html' : '../../index.html';
 
   var blocked = ["#archived-cv",".pdf","gauntlet=1"];
   var toastEl = document.getElementById('alamehan-tc-toast');

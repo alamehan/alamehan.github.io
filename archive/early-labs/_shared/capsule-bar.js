@@ -6,7 +6,7 @@
 
   if (inIframe && !inV2Subpage) return;
 
-  var isRepo = location.protocol === 'file:' && p.indexOf('/portfolio-v5/archive/') !== -1;
+  var isRepo = location.protocol === 'file:' && false;
   var idxPos = p.indexOf('/archive/early-labs/');
   var depth = 1;
   if (idxPos !== -1) {
@@ -14,7 +14,7 @@
     depth = Math.max(0, rel.split('/').length - 1);
   }
   var prefix = depth === 0 ? './' : '../'.repeat(depth);
-  var v5Href = prefix + (isRepo ? '../../WORKSHOP.html' : '../../index.html');
+  var v5Href = prefix + (isRepo ? '../../index.html' : '../../index.html');
   var labsHref = prefix + 'index.html';
 
   var st = document.createElement('style');
