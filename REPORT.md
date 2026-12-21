@@ -2,7 +2,7 @@
 
 - **Factory:** Tools Factory (Raihan Allaam · `@alamehan`)
 - **SDK:** `@tf/sdk@0.23.1`
-- **Console (`index.html`):** `console@1.30.6` (2420.6 KB)
+- **Console (`index.html`):** `console@1.30.6` (2420.8 KB)
 - **Verification:** every HTML file opened offline from `file://` in Chromium with zero page errors and zero network requests; Console → Tool → Home, Console → Story modal, and `archive/profile/index.html` → Home verified (`index.html` sole root HTML, proprietary `LICENSE`, `minify: 'oxc'`, media-only asset seal, `0` public `docs/` or raw prompt files, `D-55`, `D-56`).
 
 ## Included Tools
@@ -10,7 +10,7 @@
 | Tool | Version | File | Size | Tagline |
 |---|---|---|---|---|
 | **BizPackage** (`bizpackage`) | `1.2.3` | `tools/bizpackage.html` | 1180.2 KB | Distill raw notes and ideas into one ready-to-run business strategy and offer kit. |
-| **CareerOS** (`careeros`) | `1.6.3` | `tools/careeros.html` | 1239.9 KB | Keep every career milestone in one Master CV and export tailored PDFs for any role. |
+| **CareerOS** (`careeros`) | `1.6.3` | `tools/careeros.html` | 1240.7 KB | Keep every career milestone in one Master CV and export tailored PDFs for any role. |
 | **ContentOS** (`contentos`) | `1.4.1` | `tools/contentos.html` | 1300.5 KB | Turn any raw notes, books, or drafts into summaries, plans, and tables in one place. |
 | **CritiqueSpike** (`critiquespike`) | `1.2.1` | `tools/critiquespike.html` | 1237.1 KB | Dissect bold claims, expose hidden bias, and build sharp, objective counter-points. |
 | **Diagranimate** (`diagranimate`) | `1.3.1` | `tools/diagranimate.html` | 1131.6 KB | Morph Mermaid diagrams smoothly across versions and guide viewers node by node. |
