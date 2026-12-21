@@ -2,7 +2,7 @@
 
 - **Factory:** Tools Factory (Raihan Allaam · `@alamehan`)
 - **SDK:** `@tf/sdk@0.23.1`
-- **Console (`index.html`):** `console@1.30.5` (2419.5 KB)
+- **Console (`index.html`):** `console@1.30.6` (2420.8 KB)
 - **Verification:** every HTML file opened offline from `file://` in Chromium with zero page errors and zero network requests; Console → Tool → Home, Console → Story modal, and `archive/profile/index.html` → Home verified (`index.html` sole root HTML, proprietary `LICENSE`, `minify: 'oxc'`, media-only asset seal, `0` public `docs/` or raw prompt files, `D-55`, `D-56`).
 
 ## Included Tools
