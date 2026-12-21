@@ -1,4 +1,4 @@
-# Tools Factory Release · 2026-12-17
+# Tools Factory Release · 2026-12-21
 
 - **Factory:** Tools Factory (Raihan Allaam · `@alamehan`)
 - **SDK:** `@tf/sdk@0.23.0`
@@ -15,7 +15,7 @@
 | **CritiqueSpike** (`critiquespike`) | `1.2.1` | `tools/critiquespike.html` | 1236.9 KB | Dissect bold claims, expose hidden bias, and build sharp, objective counter-points. |
 | **Diagranimate** (`diagranimate`) | `1.3.1` | `tools/diagranimate.html` | 1131.5 KB | Morph Mermaid diagrams smoothly across versions and guide viewers node by node. |
 | **EpubTranslate** (`epubtranslate`) | `1.1.2` | `tools/epubtranslate.html` | 2498.4 KB | Translate entire EPUB books into your language while keeping every page and layout. |
-| **OmniGraph** (`omnigraph`) | `1.11.3` | `tools/omnigraph.html` | 4133.3 KB | Map the entire big picture of any subject onto one complete, zoomable branch tree. |
+| **OmniGraph** (`omnigraph`) | `1.11.4` | `tools/omnigraph.html` | 3929.2 KB | Map the entire big picture of any subject onto one complete, zoomable branch tree. |
 | **PromptCraft** (`promptcraft`) | `1.1.2` | `tools/promptcraft.html` | 1180.1 KB | Forge rough ideas into sharp, structured prompts and reusable skills in seconds. |
 | **SnapStage** (`snapstage`) | `1.0.4` | `tools/snapstage.html` | 1166.9 KB | Compose screenshots into privacy-clean product visuals, comparisons, and carousels. |
 | **SuperDocs** (`superdocs`) | `1.6.4` | `tools/superdocs.html` | 1318.4 KB | Turn messy project files into interactive docs and slide decks tailored per audience. |
