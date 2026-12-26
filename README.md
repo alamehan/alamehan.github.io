@@ -87,11 +87,12 @@ alamehan.github.io/
 ├── index.html          Unified Portfolio V5 (EN/ID, Light/Dark, 4-way studio catalog, Story modals & 3-tone CV)
 ├── tools/              13 self-contained single-file HTML studios (with in-tool Story overviews)
 ├── archive/            Curated offline Portfolio V1–V4, Early Labs (2021–2022) & Personal Profile capsule
+├── films/              A short film about every studio, loaded only when a visitor presses Play
 ├── assets/             Portfolio visual mockups (.webp), og-cover.png & adaptive README banners
 ├── 404.html & .nojekyll Static GitHub Pages routing (incl. legacy URL redirects) & underscore support
 ├── robots.txt          Search/social crawler welcome & bulk-cloner / AI-training opt-out
 ├── LICENSE             Proprietary — Free Personal & Evaluation Use (All Rights Reserved)
-└── REPORT.md           Automated build, size & offline smoke-verification report (2026-12-24)
+└── REPORT.md           Automated build, size & offline smoke-verification report (2026-12-26)
 ```
 
 </details>

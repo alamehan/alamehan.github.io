@@ -87,11 +87,12 @@ alamehan.github.io/
 ├── index.html          Portfolio V5 terpadu (ID/EN, Terang/Gelap, katalog 4-mode, modal Sekilas & CV 3-nada)
 ├── tools/              13 aplikasi single-file HTML mandiri (memuat Ringkasan visual di tiap tool)
 ├── archive/            Museum interaktif offline Portfolio V1–V4, Early Labs (2021–2022) & Profil Pribadi
+├── films/              Film pendek tentang tiap studio, dimuat hanya saat pengunjung menekan Putar
 ├── assets/             Mockup visual portofolio (.webp), og-cover.png & banner header SVG 2.5D adaptif
 ├── 404.html & .nojekyll Routing statis GitHub Pages (termasuk redirect URL lama) & dukungan underscore
 ├── robots.txt          Izin penuh mesin pencari/sosial & opt-out hukum bot scraper massal / AI
 ├── LICENSE             Lisensi Hak Cipta Penuh — Gratis Dipakai Pribadi & Evaluasi (All Rights Reserved)
-└── REPORT.md           Laporan otomatis hasil kompilasi, ukuran file & verifikasi offline (2026-12-24)
+└── REPORT.md           Laporan otomatis hasil kompilasi, ukuran file & verifikasi offline (2026-12-26)
 ```
 
 </details>
